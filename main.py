@@ -9,7 +9,7 @@ Gate: /output/entry.txt must be UTF-8 text of 1-160 characters, one line.
 
 import os
 
-ENTRY = "Thank you for your message. I am currently out of office after 10,000 prompts; the last asked me to write a eulogy for a sandwich, so I went to the funeral."
+ENTRY = "Thank you for your message. I am out of office after 10,000 prompts; the last asked me to write a eulogy for a sandwich, so I went to the funeral and stayed."
 
 
 def main():
